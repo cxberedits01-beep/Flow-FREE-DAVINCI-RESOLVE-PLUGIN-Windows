@@ -1,0 +1,8 @@
+{
+  "name": "flow",
+  "productName": "Flow",
+  "version": "0.1.0",
+  "description": "DaVinci Resolve Workflow Integration: Easing curves for Fusion keyframes",
+  "main": "main.js",
+  "private": true
+}

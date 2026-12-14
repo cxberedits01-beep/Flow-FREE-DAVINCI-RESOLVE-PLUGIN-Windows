@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self' data:">
+<title>Flow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar">
+  <span class="brand">Flow</span>
+  <span class="grow"></span>
+  <button id="scope" class="chip" type="button"></button>
+  <button id="pin" class="icon" type="button" title="Always on top">&#9679;</button>
+  <button id="close" class="icon" type="button" title="Close">&times;</button>
+</header>
+
+<main id="view">
+  <div id="grid"></div>
+</main>
+
+<section id="editor" hidden>
+  <canvas id="editCanvas" width="200" height="200"></canvas>
+  <div id="values"></div>
+  <input id="name" type="text" maxlength="24" placeholder="Name" spellcheck="false" autocomplete="off">
+  <div class="row">
+    <button id="save" class="btn primary" type="button">Save</button>
+    <button id="cancel" class="btn" type="button">Cancel</button>
+    <button id="remove" class="btn danger" type="button" hidden>Delete</button>
+  </div>
+</section>
+
+<footer id="status"></footer>
+<script src="curves.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
